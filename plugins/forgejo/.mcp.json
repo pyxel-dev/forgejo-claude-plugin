@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "forgejo": {
+      "command": "forgejo-mcp",
+      "args": ["--transport", "stdio", "--url", "${user_config.forgejo_url}"],
+      "env": {
+        "FORGEJO_ACCESS_TOKEN": "${user_config.forgejo_token}"
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "forgejo-marketplace",
+  "description": "Forgejo plugins for Claude Code",
+  "owner": { "name": "Pyxel" },
+  "plugins": [
+    {
+      "name": "forgejo",
+      "source": "./plugins/forgejo",
+      "description": "Forgejo MCP server: repositories, issues, pull requests, files, Actions"
+    }
+  ]
+}

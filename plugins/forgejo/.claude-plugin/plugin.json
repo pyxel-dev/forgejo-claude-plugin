@@ -1,0 +1,26 @@
+{
+  "name": "forgejo",
+  "displayName": "Forgejo",
+  "version": "0.1.0",
+  "description": "Connect Claude to a Forgejo instance (Codeberg or self-hosted) through forgejo-mcp",
+  "author": { "name": "Pyxel" },
+  "homepage": "https://github.com/Pyxel-dev/forgejo-claude-plugin",
+  "repository": "https://github.com/Pyxel-dev/forgejo-claude-plugin",
+  "license": "MIT",
+  "keywords": ["forgejo", "git", "mcp", "codeberg"],
+  "userConfig": {
+    "forgejo_url": {
+      "type": "string",
+      "title": "Forgejo instance URL",
+      "description": "E.g. https://codeberg.org or https://forgejo.example.org (without /api/v1)",
+      "required": true
+    },
+    "forgejo_token": {
+      "type": "string",
+      "title": "Access token",
+      "description": "Settings → Applications → Access Tokens, with the minimum scopes you need",
+      "required": true,
+      "sensitive": true
+    }
+  }
+}
